@@ -17,8 +17,6 @@ Next, make sure your method can handle multiple words:
   > substrings("Howdy partner, sit down! How's it going?", dictionary)
   => { "down" => 1, "go" => 1, "going" => 1, "how" => 2, "howdy" => 1, "it" => 2, "i" => 3, "own" => 1, "part" => 1, "partner" => 1, "sit" => 1 }
 
-
-
   Quick Tips:
 
     Recall how to turn strings into arrays and arrays into strings.
@@ -46,7 +44,7 @@ def substrings(*string, dictionary)
     if key.include?(word)
     #result[word] = key.count(word)
     #result = { word => dictionary.count()} 
-    result[word] = key.scan(word).length
+    result[word] = key.scan(word).length  
     #result = {result[word] => key.count(word)} 
     end
   end
@@ -55,25 +53,3 @@ end
 
 substrings("below", dictionary)
 
-
-# def substrings(*string, dictionary)
-  
-#   key = Array.new(string.each{|w| w.downcase}).join(" ")
-#   result = {}
-#   # key.each{|word|dictionary.include?(word)
-#   #    h = { word => dictionary.count(word)}
-#   # }
-
-#   dictionary.each do |word| 
-    
-#     if key.include?(word)
-#     #result[word] = key.count(word)
-#     #result = { word => dictionary.count()} 
-#     result[word] = key.scan(word).length
-#     #result = {result[word] => key.count(word)} 
-#     end
-#   end
-#    result
-# end
-
-# substrings("below", "low", dictionary)
